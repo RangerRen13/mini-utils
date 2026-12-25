@@ -13,6 +13,9 @@ int main(int argc, char *argv[]) {
             printf("Options:\n");
             printf("--help      Show this help text\n");
             printf("--version   Show version information\n");
+        } else if (strcmp(argv[1], "--version")) {
+            printf("mini-utils v0.3\n");
+            printf("https://github.com/RangerRen13/mini-utils\n");
         }
     }
     return EXIT_SUCCESS;
