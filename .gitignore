@@ -1,0 +1,15 @@
+# .gitignore
+
+build/
+
+*.elf
+*.exe
+*.bin
+*.hex
+*.o
+*.out
+*.a
+
+*.env
+*.local
+*.secret
