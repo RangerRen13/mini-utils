@@ -6,7 +6,7 @@ int main(int argc, char *argv[]) {
     if (argc == 2) {
         if (strcmp(argv[1], "--help")) {
             printf("mini-utils\n");
-            printf("https://github.com/mini-utils\n");
+            printf("https://github.com/RangerRen13/mini-utils\n");
             printf("\n");
             printf("true - do nothing, successfully\n");
             printf("Returns EXIT_SUCCESS (usually 0), defined in <stdlib.h>\n");
