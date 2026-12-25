@@ -5,7 +5,7 @@
 int main(int argc, char *argv[]) {
     if (argc == 2) {
         if (strcmp(argv[1], "--help")) {
-            printf("mini-utils\n");
+            printf("mini-utils true\n");
             printf("https://github.com/RangerRen13/mini-utils\n");
             printf("\n");
             printf("true - do nothing, successfully\n");
