@@ -8,5 +8,9 @@ int main(int argc, char *argv[]) {
     }
     const char *filePath = argv[1];
     FILE *file = fopen(filePath, "r");
+    if (!file) {
+        fprintf(stderr, "Error opening file!\n");
+        return EXIT_FAILURE;
+    }
     return EXIT_SUCCESS;
 }
